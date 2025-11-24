@@ -6,14 +6,17 @@ readme = "README.md"
 authors = [
     { name = "Lukas", email = "lukasarus@gmail.com" }
 ]
-requires-python = ">=3.13"
+requires-python = ">=3.13.5"
 dependencies = [
     "fastmcp>=2.13.1",
     "llama-cpp-python>=0.3.16",
 ]
 
 [project.optional-dependencies]
-agent = ["fast-agent-mcp>=0.2.25"]
+agent = [
+    "fast-agent-mcp>=0.2.25",
+    "mol-mcp",
+]
 
 [project.scripts]
 llamacpp-mcp = "llamacpp_mcp:main"
@@ -21,3 +24,6 @@ llamacpp-mcp = "llamacpp_mcp:main"
 [build-system]
 requires = ["uv_build>=0.9.2,<0.10.0"]
 build-backend = "uv_build"
+
+[tool.uv.sources]
+mol-mcp = { git = "https://github.com/lukasmki/mol-mcp" }

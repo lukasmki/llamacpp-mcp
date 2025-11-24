@@ -49,3 +49,6 @@ mcp:
     smileyllama:
       command: "uv"
       args: ["run", "llamacpp-mcp", "-i", "Llama-3.1-8B-SmileyLlama-1.1-Prompt-Following.Q4_K_M.gguf"]
+    smiles:
+      command: "uv"
+      args: ["run", "sm-mcp"]

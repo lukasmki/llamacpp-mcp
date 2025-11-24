@@ -10,7 +10,7 @@ default_instruction = """You are a helpful AI Agent."""
 
 
 # Define the agent
-@fast.agent(instruction=default_instruction, model="haiku", servers=["smileyllama"])
+@fast.agent(instruction=default_instruction, model="haiku", servers=["smileyllama", "smiles"])
 async def main():
     # use the --model command line switch or agent arguments to change model
     async with fast.run() as agent:
